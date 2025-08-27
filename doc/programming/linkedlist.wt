@@ -1,0 +1,92 @@
+{{{#!include header.html}}}
+
+{{{#!include projectheader.html}}}
+
+{{{#!include contentstart.html}}}
+
+= Using the linkedlist class =
+
+* [#intro Introduction]
+* [#values Manipulating Values]
+* [#nodes Manipulating Nodes]
+* [#sort Sorting]
+* [#iterate Iterating Manually]
+* [#types Data Types]
+
+
+[=#intro]
+== Introduction ==
+
+The [../classes/html/classlinkedlist.html linkedlist class] allows you to store an arbitrary number of values in a doubly-linked list.  Since the linkedlist class is template-based, you can store arbitrary types of values.
+
+Each linkedlist is composed of a series of linkedlistnodes.  Each linkedlistnode contains a value.
+
+
+[=#values]
+== Manipulating Values ==
+
+The linkedlist class provides methods for prepending, appending, inserting and removing values from a linked list, for finding values in the list, for getting the size of the list, clearing the list, and printing the list.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/linkedlist-values.cpp@
+}}}
+}}}
+
+
+[=#nodes]
+== Manipulating Nodes ==
+
+The linkedlist class also provides methods for manipulating list nodes directly.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/linkedlist-nodes.cpp@
+}}}
+}}}
+
+
+[=#sort]
+== Sorting ==
+
+The linkedlist class also provides methods for sorting the list.
+
+Methods for both insertion and heap sort are provided.  Insertion sort is slow, for large lists, but doesn't require any additional memory.  Heap sort is fast, even for large lists, but requires additional memory.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/linkedlist-sort.cpp@
+}}}
+}}}
+
+
+[=#iterate]
+== Iterating Manually ==
+
+The linkedlist class also provides methods for manually iterating through the list.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/linkedlist-iterate.cpp@
+}}}
+}}}
+
+
+[=#types]
+== Data Types ==
+
+Since the linkedlist class is template-based, it can store any type of data.
+
+Note that the print() method works for primitive types and strings, but for more complex types, it only prints the address of the object.
+
+Note also that the linkedlist class does not manage the data stored in it.  If you store a list of dynamically allocated strings or objects, they will not be deleted automatically when a node is removed or when the list is cleared.  They must be deleted manually.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/linkedlist-types.cpp@
+}}}
+}}}
+
+{{{#!include contentend.html}}}
+
+{{{#!include footer.html}}}

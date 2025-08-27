@@ -1,0 +1,13 @@
+DESTDIR=
+prefix=@prefix@
+exec_prefix=@exec_prefix@
+libdir=@libdir@
+includedir=@includedir@
+
+Name: rudiments
+Description: A C++ foundation class library.
+Version: @RUDIMENTS_VERSION@
+Requires:
+Libs: -L@libdir@ -lrudiments @SOCKETLIBS@ @PTHREADLIB@ @LIBEDITLIBS@ @SSLLIBS@ @GSSLIBS@ @PCRELIBS@ @LIBCURLLIBS@ @LIBICONVLIBS@ @NANOSLEEPLIB@ @CLOCKNANOSLEEPLIB@ @CRYPTLIB@ @INETATONLIB@ @NETAPI32LIB@ @BELIB@ @GNULIB@ @CRTLIB@ @DLLIB@ @GETPGIDLIB@ @MASLIB@
+Cflags: -I@includedir@/rudiments @PTHREADINCLUDES@ @LIBEDITINCLUDES@ @SSLINCLUDES@ @GSSINCLUDES@ @PCREINCLUDES@ @LIBCURLINCLUDES@ @LIBICONVINCLUDES@ @APACHEINCLUDES@
+

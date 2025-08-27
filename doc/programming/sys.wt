@@ -1,0 +1,73 @@
+{{{#!include header.html}}}
+
+{{{#!include projectheader.html}}}
+
+{{{#!include contentstart.html}}}
+
+= Using the sys class =
+
+* [#intro Introduction]
+* [#info Getting System Information]
+* [#reboot Reboot]
+* [#shutdown Shutdown]
+* [#halt Halt]
+
+
+[=#intro]
+== Introduction ==
+
+The [../classes/html/classsys.html sys class] provides methods for getting information about the operating system and controlling the state of the operating system.
+
+
+[=#info]
+== Getting System Information ==
+
+In this example, various bits of system information are printed out.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/sys.cpp@
+}}}
+}}}
+
+Note that not all systems support every piece of information.  If a piece of information is unsupported, then a -1 is returned.
+
+
+[=#reboot]
+== Reboot ==
+
+This example reboots the system, when run as root or Administrator.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/reboot.cpp@
+}}}
+}}}
+
+
+[=#shutdown]
+== Shutdown ==
+
+This example performs a graceful system shutdown, when run as root or Administrator.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/shutdown.cpp@
+}}}
+}}}
+
+
+[=#halt]
+== Halt ==
+
+This example performs a less-graceful system halt, when run as root or Administrator.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/halt.cpp@
+}}}
+}}}
+
+{{{#!include contentend.html}}}
+
+{{{#!include footer.html}}}

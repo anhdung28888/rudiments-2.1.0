@@ -1,0 +1,5 @@
+// Copyright (c) David Muse
+// See the COPYING file for more information.
+
+		mvcservice(mvcservice &m) {};
+		mvcservice	&operator=(mvcservice &m) { return *this; };

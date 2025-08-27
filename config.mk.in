@@ -1,0 +1,138 @@
+RUDIMENTS_VERSION = @RUDIMENTS_VERSION@
+SONAME_VERSION_INFO = @SONAME_VERSION_INFO@
+
+# installation directories
+prefix = @prefix@
+exec_prefix = @exec_prefix@
+bindir = @bindir@
+includedir = @includedir@
+libdir = @libdir@
+mandir = @mandir@
+datadir = @datadir@
+docdir = ${datadir}/doc/rudiments
+licensedir = ${datadir}/licenses/rudiments
+acdir = ${datadir}/rudiments/autoconf
+localstatedir = @localstatedir@
+tmpdir = $(localstatedir)/run/rudiments
+
+# command separator
+AND = ;
+
+# "this directory" prefix
+THISDIR = ./
+
+# script extension
+SCRIPTINT =
+SCRIPTEXT = .sh
+
+# shell
+SHELL = @SHELL@
+
+# libtool command
+LIBTOOL = @LIBTOOL@
+
+# compile commands
+LTCOMPILE = $(LIBTOOL) --mode=compile
+CXX = @CXX@
+COMPILE = -c
+OUT = -o 
+BASECPPFLAGS = @WALL@ @WERROR@ @WNOLONGDOUBLE@ @WNOFORMAT@ @WNOOVERLOADEDVIRTUAL@ @WNODEPRECATEDDECLARATIONS@ @WNOSTRINGPLUSINT@ @CPPFLAGS@ @PTHREADINCLUDES@ @LIBEDITINCLUDES@ @SSLINCLUDES@ @GSSINCLUDES@ @PCREINCLUDES@ @LIBCURLINCLUDES@ @LIBICONVINCLUDES@ @APACHEINCLUDES@ -DTMPDIR=\"$(tmpdir)\"
+EXPORTSCPPFLAGS =
+EXTRACPPFLAGS = @EXTRACPPFLAGS@
+CXXFLAGS = @CXXFLAGS@ @PIPE@
+INC = -I
+OBJ = lo
+
+# linker flags
+LTLINK = @MACOSXDEPLOYMENTTARGET@ $(LIBTOOL) --mode=link
+LINK = @CXX@
+AR = @AR@
+LDFLAGS = @LDFLAGS@
+LINKFLAGS = -rpath $(libdir) -version-info $(SONAME_VERSION_INFO) -no-undefined
+MODLINKFLAGS = -rpath $(libdir) -avoid-version -module -no-undefined
+APACHELINKFLAGS = @APACHELINKFLAGS@
+LIBPATH = -L
+LIB = -l
+INSTALLLIB = installlib
+UNINSTALLLIB = uninstalllib
+DLLEXT = 
+LIBEXT = la
+
+# install commands
+LTINSTALL = $(LIBTOOL) --mode=install
+CP = cp
+CHMOD = chmod
+MKINSTALLDIRS = $(top_builddir)/mkinstalldirs
+LTFINISH = $(LIBTOOL) --mode=finish
+
+# uninstall/clean commands
+LTUNINSTALL = $(LIBTOOL) --mode=uninstall
+RM = rm -f
+RMTREE = rm -rf
+
+# ssl library
+OPENSSL = @OPENSSL@
+SSLLIBS = @SSLLIBS@
+
+# test cert target
+SERVERPEM = @SERVERPEM@
+
+# GSS library
+GSSLIBS = @GSSLIBS@
+
+# regular expression library
+PCRELIBS = @PCRELIBS@
+
+# libcurl library
+LIBCURLLIBS = @LIBCURLLIBS@
+
+# socket library
+SOCKETLIBS = @SOCKETLIBS@
+
+# pthreads library
+PTHREADLIB = @PTHREADLIB@
+
+# nanosleep library
+NANOSLEEPLIB = @NANOSLEEPLIB@
+
+# clock_nanosleep library
+CLOCKNANOSLEEPLIB = @CLOCKNANOSLEEPLIB@
+
+# crypt library
+CRYPTLIB = @CRYPTLIB@
+
+# inet_aton library
+INETATONLIB = @INETATONLIB@
+
+# netapi32 library
+NETAPI32LIB = @NETAPI32LIB@
+
+# dl library
+DLLIB = @DLLIB@
+
+# be library
+BELIB = @BELIB@
+
+# gnu library
+GNULIB = @GNULIB@
+
+# crt library
+CRTLIB = @CRTLIB@
+
+# getpgid library
+GETPGIDLIB = @GETPGIDLIB@
+
+# libedit library
+LIBEDITLIBS = @LIBEDITLIBS@
+
+# libiconv library
+LIBICONVLIBS = @LIBICONVLIBS@
+
+# mas library
+MASLIB = @MASLIB@
+
+# rudiments library (for tests)
+RUDIMENTSLIB = -L$(top_builddir)/src -lrudiments
+
+# Microsoft-specific stuff
+EXE = @EXE@

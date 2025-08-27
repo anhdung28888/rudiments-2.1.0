@@ -1,0 +1,66 @@
+<!--#include virtual="header.html"-->
+
+<!--#include virtual="projectheader.html"-->
+
+<!--#include virtual="contentstart.html"-->
+
+<h1>Using the parameterstring class</h1>
+
+<p>Sometimes a function needs to take an arbitrary set of parameters.  For
+example, a function for connecting to a database may need host, port, socket,
+username and password, any of which could be omitted depending on the
+database.  Though C++ support methods which take an arbitrary number of
+parameters, sometimes it is more convenient to for the method to accept a
+single string parameter with name/value pairs in it instead.</p>
+
+<p>The parameterstring class provides methods for parsing and accessing
+a parameter string of the following form:</p>
+
+<blockquote>
+<!-- Generator: GNU source-highlight 3.1.9
+by Lorenzo Bettini
+http://www.lorenzobettini.it
+http://www.gnu.org/software/src-highlite -->
+<pre><tt>name1<font color="#990000">=</font><font color="#FF0000">'value1'</font><font color="#990000">;</font>name2<font color="#990000">=</font><font color="#FF0000">'value2'</font><font color="#990000">;</font>name3<font color="#990000">=</font><font color="#FF0000">'value3'</font></tt></pre>
+
+</blockquote>
+<p>The single quotes are optional.  If a parameter needs to contain a single
+quote, then it can be escaped as follows:</p>
+
+<blockquote>
+<!-- Generator: GNU source-highlight 3.1.9
+by Lorenzo Bettini
+http://www.lorenzobettini.it
+http://www.gnu.org/software/src-highlite -->
+<pre><tt>name<font color="#990000">=</font><font color="#FF0000">'</font><font color="#CC33CC">\'</font><font color="#FF0000">value</font><font color="#CC33CC">\'</font><font color="#FF0000">'</font></tt></pre>
+
+</blockquote>
+<p>Backslashes can be similarly escaped:</p>
+
+<blockquote>
+<!-- Generator: GNU source-highlight 3.1.9
+by Lorenzo Bettini
+http://www.lorenzobettini.it
+http://www.gnu.org/software/src-highlite -->
+<pre><tt>name<font color="#990000">=</font><font color="#FF0000">'</font><font color="#CC33CC">\\</font><font color="#FF0000">value</font><font color="#CC33CC">\\</font><font color="#FF0000">'</font></tt></pre>
+
+</blockquote>
+<p><a href="../images/traffic_cone.png"><img src="../images/traffic_cone.png"/></a></p>
+
+<p>Coming soon...</p>
+
+<blockquote>
+<!-- Generator: GNU source-highlight 3.1.9
+by Lorenzo Bettini
+http://www.lorenzobettini.it
+http://www.gnu.org/software/src-highlite -->
+<pre><tt><font color="#009900">int</font> <b><font color="#000000">main</font></b><font color="#990000">(</font><font color="#009900">int</font> argc<font color="#990000">,</font> <b><font color="#0000FF">const</font></b> <font color="#009900">char</font> <font color="#990000">**</font>argv<font color="#990000">)</font> <font color="#FF0000">{</font>
+	<i><font color="#9A1900">// FIXME: example...</font></i>
+<font color="#FF0000">}</font>
+</tt></pre>
+
+</blockquote>
+<!--#include virtual="contentend.html"-->
+
+<!--#include virtual="footer.html"-->
+

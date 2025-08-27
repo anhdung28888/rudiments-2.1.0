@@ -1,0 +1,73 @@
+{{{#!include header.html}}}
+
+{{{#!include projectheader.html}}}
+
+{{{#!include contentstart.html}}}
+
+= Using the datetime class =
+
+* [#intro Introduction]
+* [#formats Output Formats]
+* [#sources Date/Time Sources]
+* [#math Date Math]
+* [#timezones Timezones]
+
+
+[=#intro]
+== Introduction ==
+
+The [../classes/html/classdatetime.html datetime class] represents a date/time combination and provides methods for getting and setting dates and times, converting date/time formats and accessing various date/time values.
+
+Dealing with dates and times is classically one of the most difficult things to do on a computer.  The "standard" functions and structures associated with dates and times are complex, vary widely from platform to platform and in many cases are not thread safe.  The datetime class attempts to rectify this situation.
+
+
+[=#formats]
+== Output Formats ==
+
+The datetime class provides basic methods for getting the system date and time, and returning it in various formats.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/datetime-basic.cpp@
+}}}
+}}}
+
+
+[=#sources]
+== Date/Time Sources ==
+
+An instance of the datetime class can be initialized from many different sources: the system clock, a formatted string, or from the number of seconds (and optionally microseconds) since 1970.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/datetime-init.cpp@
+}}}
+}}}
+
+
+[=#math]
+== Date Math ==
+
+The datetime class also provides methods for doing date math.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/datetime-math.cpp@
+}}}
+}}}
+
+
+[=#timezones]
+== Timezones ==
+
+The datetime class also provides methods for getting information about timezones and converting date/times between timezones.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/datetime-tz.cpp@
+}}}
+}}}
+
+{{{#!include contentend.html}}}
+
+{{{#!include footer.html}}}

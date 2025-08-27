@@ -1,0 +1,47 @@
+{{{#!include header.html}}}
+
+{{{#!include projectheader.html}}}
+
+{{{#!include contentstart.html}}}
+
+= Using the serviceentry class =
+
+* [#intro Introduction]
+* [#name Lookup By Name]
+* [#number Lookup By Number]
+
+
+[=#intro]
+== Introduction ==
+
+The [../classes/html/classserviceentry.html serviceentry class] provides methods for retrieving network service definitions.  These are usually defined in a file like /etc/services on unix-like systems or C:\Windows\System32\drivers\etc\services on Windows, or are served from another source via the name-service switch.
+
+Services can be looked up by name or number.
+
+
+[=#name]
+== Lookup By Name ==
+
+In this example, information for the "smtp" service, "tcp" protocol is retrieved.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/serviceentry-name.cpp@
+}}}
+}}}
+
+
+[=#number]
+== Lookup By Number ==
+
+In this example, information for "service number 25", "tcp" protocol is retrieved.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/serviceentry-number.cpp@
+}}}
+}}}
+
+{{{#!include contentend.html}}}
+
+{{{#!include footer.html}}}

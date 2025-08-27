@@ -1,0 +1,65 @@
+top_builddir = ..
+
+include ../config.mk
+
+CPPFLAGS = $(WERROR) $(BASECPPFLAGS) $(EXPORTSCPPFLAGS) $(INC)../ $(INC)../include $(EXTRACPPFLAGS)
+LIBS = $(SOCKETLIBS) $(PTHREADLIB) $(LIBEDITLIBS) $(SSLLIBS) $(GSSLIBS) $(PCRELIBS) $(LIBCURLLIBS) $(LIBICONVLIBS) $(NANOSLEEPLIB) $(CLOCKNANOSLEEPLIB) $(CRYPTLIB) $(INETATONLIB) $(NETAPI32LIB) $(BELIB) $(GNULIB) $(CRTLIB) $(DLLIB) $(GETPGIDLIB) $(MASLIB) $(DEBUGLIB)
+
+SRCS = @SRCS@
+LOBJS = @LOBJS@
+
+APACHESRCS = @APACHESRCS@
+APACHELOBJS = @APACHELOBJS@
+
+.SUFFIXES: .lo .obj .cpp
+
+.cpp.lo:
+	$(LTCOMPILE) $(CXX) $(CXXFLAGS) $(CPPFLAGS) $(COMPILE) $< $(OUT)$@
+
+.cpp.obj:
+	$(CXX) $(CXXFLAGS) $(CPPFLAGS) $(COMPILE) $<
+
+all:
+	$(MAKE) librudiments.$(LIBEXT)
+	@MAKELIBRUDIMENTSAPACHE@
+
+clean:
+	$(RM) *.lo *.o *.obj *.$(LIBEXT) *.lib *.exp *.idb *.pdb *.manifest *.ii
+	$(RMTREE) .libs
+
+librudiments.$(LIBEXT): $(SRCS) $(LOBJS)
+	$(LTLINK) $(LINK) $(OUT)$@ $(LOBJS) $(LDFLAGS) $(LIBS) $(LINKFLAGS)
+
+librudiments-apache.$(LIBEXT): $(APACHESRCS) $(APACHELOBJS)
+	$(LTLINK) $(LINK) $(OUT)$@ $(APACHELOBJS) $(LDFLAGS) $(RUDIMENTSLIB) $(LIBS) $(APACHELINKFLAGS)
+
+install: $(INSTALLLIB) @INSTALLLIBAPACHE@
+	$(MKINSTALLDIRS) $(tmpdir)
+	$(CHMOD) 777 $(tmpdir)
+
+installdll:
+	$(MKINSTALLDIRS) $(bindir)
+	$(LTINSTALL) $(CP) librudiments.$(LIBEXT) $(bindir)
+	$(MKINSTALLDIRS) $(libdir)
+	$(LTINSTALL) $(CP) librudiments.lib $(libdir)
+
+installlib:
+	$(MKINSTALLDIRS) $(libdir)
+	$(LTINSTALL) $(CP) librudiments.$(LIBEXT) $(libdir)
+	$(LTFINISH) $(libdir)
+
+installlibapache:
+	$(MKINSTALLDIRS) $(libdir)
+	$(LTINSTALL) $(CP) librudiments-apache.$(LIBEXT) $(libdir)
+	$(LTFINISH) $(libdir)
+
+uninstall: $(UNINSTALLLIB)
+	$(RMTREE) $(tmpdir)
+
+uninstalldll:
+	$(LTUNINSTALL) $(RM) $(bindir)/librudiments.$(LIBEXT)
+	$(LTUNINSTALL) $(RM) $(libdir)/librudiments.lib
+
+uninstalllib:
+	$(LTUNINSTALL) $(RM) $(libdir)/librudiments.$(LIBEXT)
+	$(LTUNINSTALL) $(RM) $(libdir)/librudiments-apache.$(LIBEXT)

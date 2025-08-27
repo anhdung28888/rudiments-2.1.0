@@ -1,0 +1,3 @@
+#!/bin/sh
+
+./tlsserver -cert ./server.pem -validate yes -ca ./ca.pem

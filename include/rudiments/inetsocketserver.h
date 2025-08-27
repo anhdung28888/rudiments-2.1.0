@@ -1,0 +1,79 @@
+// Copyright (c) David Muse
+// See the COPYING file for more information.
+
+#ifndef RUDIMENTS_INETSOCKETSERVER_H
+#define RUDIMENTS_INETSOCKETSERVER_H
+
+#include <rudiments/private/inetsocketserverincludes.h>
+
+/** The inetsocketserver class allows you to write programs that can talk to
+ *  other programs across a network over TCP stream sockets.
+ * 
+ *  The inetsocketserver class provides methods for setting up sockets and
+ *  accepting client connections.  Its ultimate parent class, filedescriptor,
+ *  provides methods for reading and writing data and closing connections.
+ * 
+ *  If you need to listen on more than one socket at a time or a combination
+ *  of sockets and other file descriptors, then you should use the
+ *  inetsocketserver class in conjunction with the listener class. */
+class RUDIMENTS_DLLSPEC inetsocketserver :
+			public socketserver, public inetsocketutil {
+	public:
+
+		/** Creates an instance of the inetsocketserver class. */
+		inetsocketserver();
+
+		/** Deletes this instance of the inetsocketserver class. */
+		virtual		~inetsocketserver();
+
+		/** Convenience method that calls open(),
+		 *  reuseAddresses(), bind() and listen().  If you need to set
+		 *  other socket options or do anything else special between
+		 *  those discrete steps then you should use the methods
+		 *  individually.
+		 * 
+		 *  Listens on "address" and "port" and allow "backlog"
+		 *  connections to pile up before refusing them.
+		 * 
+		 *  To listen on all addresses enter a NULL
+		 *  for "address".  Entering a value of 0 for
+		 *  the "port" causes the server to listen on an
+		 *  arbitrary port.
+		 * 
+		 *  The getPort() method can be used later to 
+		 *  discover this port.
+		 * 
+		 *  Returns true on success and false on failure. */
+		bool	listen(const char *address,
+					uint16_t port,
+					uint32_t backlog);
+
+		/** Opens the socket.
+		 * 
+		 *  Returns true on success and false on failure. */
+		bool	open();
+
+		/** Associates the socket with an address.
+		 * 
+		 *  Returns true on success and false on failure. */
+		bool	bind();
+
+		/** Waits until a client connects then places that connection
+		 *  in queue to be accept()ed.  Up to "backlog" connections may
+		 *  be queued before future conenctions are refused. 
+		 *
+		 *  Returns true on success and false on failure. */
+		bool	listen();
+
+		/** Removes the client connection from the queue and associates
+		 *  a new socket with that connection.  Communication with the
+		 *  client may be done over this new socket.  
+		 * 
+		 *  Returns an inetsocketclient on success and NULL on
+		 *  failure. */
+		filedescriptor	*accept();
+
+	#include <rudiments/private/inetsocketserver.h>
+};
+
+#endif

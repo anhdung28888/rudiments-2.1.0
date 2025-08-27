@@ -1,0 +1,8 @@
+// Copyright (c) David Muse
+// See the COPYING file for more information.
+
+	protected:
+		bool	configureSerialPort(int32_t fd, const char *baud);
+
+	private:
+		modemutilprivate	*pvt;

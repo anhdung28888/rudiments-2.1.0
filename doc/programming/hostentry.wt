@@ -1,0 +1,45 @@
+{{{#!include header.html}}}
+
+{{{#!include projectheader.html}}}
+
+{{{#!include contentstart.html}}}
+
+= Using the hostentry class =
+
+* [#intro Introduction]
+* [#hostname Lookup By Hostname]
+* [#address Lookup By Address]
+
+
+[=#intro]
+== Introduction ==
+
+The [../classes/html/classhostentry.html hostentry class] provides methods for retrieveing information about hosts by hostname or address.
+
+
+[=#hostname]
+== Lookup By Hostname ==
+
+In this example, host information is retrieved by hostname.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/hostentry-hostname.cpp@
+}}}
+}}}
+
+
+[=#address]
+== Lookup By Address ==
+
+In this example, host information is retrieved by address.  In particular, an IPv4 address.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/hostentry-address.cpp@
+}}}
+}}}
+
+{{{#!include contentend.html}}}
+
+{{{#!include footer.html}}}

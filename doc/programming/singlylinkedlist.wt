@@ -1,0 +1,102 @@
+{{{#!include header.html}}}
+
+{{{#!include projectheader.html}}}
+
+{{{#!include contentstart.html}}}
+
+= Using the singlylinkedlist class =
+
+* [#intro Introduction]
+* [#values Manipulating Values]
+* [#nodes Manipulating Nodes]
+* [#sort Sorting]
+* [#iterate Iterating Manually]
+* [#types Data Types]
+
+
+[=#intro]
+== Introduction ==
+
+The [../classes/html/classsinglylinkedlist.html singlylinkedlist class] allows you to store an arbitrary number of values in a singly-linked list.  Since the singlylinkedlist class is template-based, you can store arbitrary types of values.
+
+Each singlylinkedlist is composed of a series of singlylinkedlistnodes.  Each singlylinkedlistnode contains a value.
+
+This class is similar to the [../classes/html/classlinkedlist.html linkedlist class] but uses less memory and many of its operations are faster.
+
+However, the move, detach and remove operations are much slower.  If your application must run these operations regularly, you should consider using the linkedlist class instead.
+
+
+[=#values]
+== Manipulating Values ==
+
+The singlylinkedlist class provides methods for prepending, appending, inserting and removing values from a linked list, for finding values in the list, for getting the size of the list, clearing the list, and printing the list.
+
+Note that unlike the linkedlist class, there is no method for inserting a value before another value, only a method for inserting a value after another value.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/singlylinkedlist-values.cpp@
+}}}
+}}}
+
+
+[=#nodes]
+== Manipulating Nodes ==
+
+The singlylinkedlist class also provides methods for manipulating list nodes directly.
+
+Note that unlike the linkedlist class, there are no methods for inserting or moving a node before another node, only methods for inserting and moving a node after another node.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/singlylinkedlist-nodes.cpp@
+}}}
+}}}
+
+
+[=#sort]
+== Sorting ==
+
+The singlylinkedlist class also provides methods for sorting the list.
+
+Methods for both insertion and heap sort are provided.  Insertion sort is slow, for large lists, but doesn't require any additional memory.  Heap sort is fast, even for large lists, but requires additional memory.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/singlylinkedlist-sort.cpp@
+}}}
+}}}
+
+
+[=#iterate]
+== Iterating Manually ==
+
+The singlylinkedlist class also provides methods for manually iterating through the list.
+
+Note, that unlike the linkedlistnode class, the singlylinkedlistnode class does not have a getPrevious() method.  Thus, it is impossible to iterate backwards through a singlylinkedlist.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/singlylinkedlist-iterate.cpp@
+}}}
+}}}
+
+
+[=#types]
+== Data Types ==
+
+Since the singlylinkedlist class is template-based, it can store any type of data.
+
+Note that the print() method works for primitive types and strings, but for more complex types, it only prints the address of the object.
+
+Note also that the singlylinkedlist class does not manage the data stored in it.  If you store a list of dynamically allocated strings or objects, they will not be deleted automatically when a node is removed or the list is cleared.  They must be deleted manually.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/singlylinkedlist-types.cpp@
+}}}
+}}}
+
+{{{#!include contentend.html}}}
+
+{{{#!include footer.html}}}

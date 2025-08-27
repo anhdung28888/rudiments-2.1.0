@@ -1,0 +1,81 @@
+<!--#include virtual="header.html"-->
+
+<!--#include virtual="projectheader.html"-->
+
+<!--#include virtual="contentstart.html"-->
+
+<h1>Using the xmldom and domnode classes</h1>
+
+<p>The xmldom and domnode classes provide a framework for DOM parsing of XML documents.  The xmldom class provides methods for parsing the document and accessing it's root node.  Each node of the document is represented by an instance of the domnode class.  The domnode class provides methods for accessing a node's data, attributes, child nodes, parent nodes and sibling nodes.  Since the xmldom class creates a representation of the XML document in memory, it should not be used to process arbitrarily large documents which could exhaust system memory.</p>
+
+<p>The following XML file contains an address book.</p>
+
+<blockquote>
+<!-- Generator: GNU source-highlight 3.1.9
+by Lorenzo Bettini
+http://www.lorenzobettini.it
+http://www.gnu.org/software/src-highlite -->
+<pre><tt><b><font color="#000080">&lt;?xml</font></b> <font color="#009900">version</font><font color="#990000">=</font><font color="#FF0000">"1.0"</font><b><font color="#000080">?&gt;</font></b>
+<b><font color="#000080">&lt;!DOCTYPE</font></b> <font color="#009900">instances</font> <font color="#009900">SYSTEM</font> <font color="#FF0000">"adbook.dtd </font>
+<font color="#FF0000">&lt;addressbook&gt;</font>
+<font color="#FF0000">        &lt;person firstname="</font><font color="#009900">David</font><font color="#FF0000">" middlename="</font><font color="#009900">Lee</font><font color="#FF0000">" lastname="</font><font color="#009900">Muse</font> 
+                &lt;<font color="#009900">phones</font><b><font color="#000080">&gt;</font></b>
+                        <b><font color="#0000FF">&lt;phone</font></b> <font color="#009900">location</font><font color="#990000">=</font><font color="#FF0000">"home"</font> <font color="#009900">number</font><font color="#990000">=</font><font color="#FF0000">"1-222-333-4444"</font><b><font color="#0000FF">/&gt;</font></b>
+                        <b><font color="#0000FF">&lt;phone</font></b> <font color="#009900">location</font><font color="#990000">=</font><font color="#FF0000">"work"</font> <font color="#009900">number</font><font color="#990000">=</font><font color="#FF0000">"1-333-444-5555"</font><b><font color="#0000FF">/&gt;</font></b>
+                        <b><font color="#0000FF">&lt;phone</font></b> <font color="#009900">location</font><font color="#990000">=</font><font color="#FF0000">"mobile"</font> <font color="#009900">number</font><font color="#990000">=</font><font color="#FF0000">"1-444-555-6666"</font><b><font color="#0000FF">/&gt;</font></b>
+                <b><font color="#0000FF">&lt;/phones&gt;</font></b>
+                <b><font color="#0000FF">&lt;addresses&gt;</font></b>
+                        <b><font color="#0000FF">&lt;address</font></b> <font color="#009900">location</font><font color="#990000">=</font><font color="#FF0000">"home"</font> <font color="#009900">address</font><font color="#990000">=</font><font color="#FF0000">"1234 homestreet dr."</font> <font color="#009900">city</font><font color="#990000">=</font><font color="#FF0000">"mycity"</font> <font color="#009900">state</font><font color="#990000">=</font><font color="#FF0000">"GA"</font> <font color="#009900">zip</font><font color="#990000">=</font><font color="#FF0000">"12345"</font><b><font color="#0000FF">/&gt;</font></b>
+                        <b><font color="#0000FF">&lt;address</font></b> <font color="#009900">location</font><font color="#990000">=</font><font color="#FF0000">"work"</font> <font color="#009900">address</font><font color="#990000">=</font><font color="#FF0000">"2345 workstreet dr."</font> <font color="#009900">city</font><font color="#990000">=</font><font color="#FF0000">"mycity"</font> <font color="#009900">state</font><font color="#990000">=</font><font color="#FF0000">"GA"</font> <font color="#009900">zip</font><font color="#990000">=</font><font color="#FF0000">"23456"</font><b><font color="#0000FF">/&gt;</font></b>
+                <b><font color="#0000FF">&lt;/addresses&gt;</font></b>
+                <b><font color="#0000FF">&lt;emails&gt;</font></b>
+                        <b><font color="#0000FF">&lt;email</font></b> <font color="#009900">location</font><font color="#990000">=</font><font color="#FF0000">"home"</font> <font color="#009900">address</font><font color="#990000">=</font><font color="#FF0000">"dmuse@firstworks.com"</font><b><font color="#0000FF">/&gt;</font></b>
+                        <b><font color="#0000FF">&lt;email</font></b> <font color="#009900">location</font><font color="#990000">=</font><font color="#FF0000">"work"</font> <font color="#009900">address</font><font color="#990000">=</font><font color="#FF0000">"dmuse@workemail.com"</font><b><font color="#0000FF">/&gt;</font></b>
+                <b><font color="#0000FF">&lt;/emails&gt;</font></b>
+        <b><font color="#0000FF">&lt;/person&gt;</font></b>
+<b><font color="#0000FF">&lt;/addressbook&gt;</font></b></tt></pre>
+
+</blockquote>
+<p>The following program parses the addressbook and prints it to the screen.</p>
+
+<p><a href="../images/traffic_cone.png"><img src="../images/traffic_cone.png"/></a></p>
+
+<p>Coming soon...</p>
+
+<blockquote>
+<!-- Generator: GNU source-highlight 3.1.9
+by Lorenzo Bettini
+http://www.lorenzobettini.it
+http://www.gnu.org/software/src-highlite -->
+<pre><tt><font color="#009900">int</font> <b><font color="#000000">main</font></b><font color="#990000">(</font><font color="#009900">int</font> argc<font color="#990000">,</font> <b><font color="#0000FF">const</font></b> <font color="#009900">char</font> <font color="#990000">**</font>argv<font color="#990000">)</font> <font color="#FF0000">{</font>
+	<i><font color="#9A1900">// FIXME: example...</font></i>
+<font color="#FF0000">}</font>
+</tt></pre>
+
+</blockquote>
+<p>Here is the output of the program above.</p>
+
+<blockquote>
+<!-- Generator: GNU source-highlight 3.1.9
+by Lorenzo Bettini
+http://www.lorenzobettini.it
+http://www.gnu.org/software/src-highlite -->
+<pre><tt>David Lee Muse
+<b><font color="#008080">Phones:</font></b>
+        home<font color="#990000">:</font> <font color="#993399">1</font><font color="#990000">-</font><font color="#993399">222</font><font color="#990000">-</font><font color="#993399">333</font><font color="#990000">-</font><font color="#993399">4444</font>
+        work<font color="#990000">:</font> <font color="#993399">1</font><font color="#990000">-</font><font color="#993399">333</font><font color="#990000">-</font><font color="#993399">444</font><font color="#990000">-</font><font color="#993399">5555</font>
+        mobile<font color="#990000">:</font> <font color="#993399">1</font><font color="#990000">-</font><font color="#993399">444</font><font color="#990000">-</font><font color="#993399">555</font><font color="#990000">-</font><font color="#993399">6666</font>
+
+<b><font color="#008080">Addresses:</font></b>
+        home<font color="#990000">:</font> <font color="#993399">1234</font> <font color="#008080">homestreet</font> dr<font color="#990000">.</font> mycity<font color="#990000">,</font> GA <font color="#993399">12345</font>
+        work<font color="#990000">:</font> <font color="#993399">2345</font> <font color="#008080">workstreet</font> dr<font color="#990000">.</font> mycity<font color="#990000">,</font> GA <font color="#993399">23456</font>
+
+<b><font color="#008080">Emails:</font></b>
+        home<font color="#990000">:</font> dmuse@firstworks<font color="#990000">.</font>com
+        work<font color="#990000">:</font> dmuse@workemail<font color="#990000">.</font>com</tt></pre>
+
+</blockquote>
+<!--#include virtual="contentend.html"-->
+
+<!--#include virtual="footer.html"-->
+

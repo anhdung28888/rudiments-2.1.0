@@ -1,0 +1,19 @@
+{{{#!include header.html}}}
+
+{{{#!include projectheader.html}}}
+
+{{{#!include contentstart.html}}}
+
+= Using the groupentry class =
+
+The [../classes/html/classgroupentry.html groupentry class] provides methods for retrieving information about groups.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/groupentry.cpp@
+}}}
+}}}
+
+{{{#!include contentend.html}}}
+
+{{{#!include footer.html}}}

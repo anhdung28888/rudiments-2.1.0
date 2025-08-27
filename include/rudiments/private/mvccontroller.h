@@ -1,0 +1,5 @@
+// Copyright (c) David Muse
+// See the COPYING file for more information.
+
+		mvccontroller(mvccontroller &m) {};
+		mvccontroller	&operator=(mvccontroller &m) { return *this; };

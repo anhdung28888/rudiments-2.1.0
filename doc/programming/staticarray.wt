@@ -1,0 +1,19 @@
+{{{#!include header.html}}}
+
+{{{#!include projectheader.html}}}
+
+{{{#!include contentstart.html}}}
+
+= Using the staticarray class =
+
+...
+
+{{{#!blockquote
+{{{#!code
+@../../examples/staticarray.cpp@
+}}}
+}}}
+
+{{{#!include contentend.html}}}
+
+{{{#!include footer.html}}}

@@ -1,0 +1,11 @@
+// Copyright (c) David Muse
+// See the COPYING file for more information.
+
+#include <rudiments/object.h>
+
+// for uid_t
+#include <sys/types.h>
+
+#include <rudiments/threadmutex.h>
+
+class userentryprivate;

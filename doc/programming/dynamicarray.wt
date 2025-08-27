@@ -1,0 +1,19 @@
+{{{#!include header.html}}}
+
+{{{#!include projectheader.html}}}
+
+{{{#!include contentstart.html}}}
+
+= Using the dynamicarray class =
+
+...
+
+{{{#!blockquote
+{{{#!code
+@../../examples/dynamicarray.cpp@
+}}}
+}}}
+
+{{{#!include contentend.html}}}
+
+{{{#!include footer.html}}}

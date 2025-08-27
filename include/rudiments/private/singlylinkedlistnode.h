@@ -1,0 +1,9 @@
+// Copyright (c) David Muse
+// See the COPYING file for more information
+
+		void	setNext(listnode<valuetype> *next);
+		void	setPrevious(listnode<valuetype> *previous);
+
+	private:
+		valuetype		value;
+		listnode<valuetype>	*next;

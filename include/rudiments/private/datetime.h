@@ -1,0 +1,28 @@
+// Copyright (c) David Muse
+// See the COPYING file for more information.
+
+	private:
+		void	construct();
+		bool	clear();
+
+		bool	getBrokenDownTimeFromEpoch();
+		void	setWeekOfYear(void *tms);
+		bool	normalize();
+		void	processTZ(void *tms);
+
+		bool	setTZ(const char *zone, char **oldzone, bool ignoredst);
+		bool	restoreTZ(char *oldzone);
+
+		const char	*lookupCombinedTimeZone(const char *zone);
+		bool		daylightZone(const char *zone);
+
+		const char	*getTzName(int32_t index, void *tms);
+
+		static int16_t	adjustHour(int16_t hour,
+						const char *timestring);
+		static int32_t	fractionToMicroseconds(const char *fraction);
+
+		static bool	acquireLock();
+		static bool	releaseLock();
+
+		datetimeprivate	*pvt;

@@ -1,0 +1,8 @@
+// Copyright (c) David Muse
+// See the COPYING file for more information.
+
+		wastebasket(wastebasket &w) {};
+		wastebasket	&operator=(wastebasket &w) { return *this; };
+
+	private:
+		wastebasketprivate	*pvt;

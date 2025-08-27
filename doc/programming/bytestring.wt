@@ -1,0 +1,62 @@
+{{{#!include header.html}}}
+
+{{{#!include projectheader.html}}}
+
+{{{#!include contentstart.html}}}
+
+= Using the bytestring class =
+
+* [#intro Introduction]
+* [#manip Manipulating Byte Strings]
+* [#comp Comparing Byte Strings]
+* [#find Finding Data in Byte Strings]
+
+
+[=#intro]
+== Introduction ==
+
+The bytestring class provides methods for manipulating byte strings.
+
+In addition to some unique methods, analogs for the standard C "memory" functions are provided.  However, unlike the standard C functions, the bytestring methods are NULL safe.  Your application will not crash if a NULL is passed in, and instead, will give intuitive results.
+
+
+[=#manip]
+== Manipulating Byte Strings ==
+
+The bytestring class provides methods for zeroing, initializing, duplicating, and copying byte strings.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/bytestring-copy.cpp@
+}}}
+}}}
+
+
+[=#comp]
+== Comparing Byte Strings ==
+
+The bytestring class also provides a compare() method for comparing two byte strings.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/bytestring-compare.cpp@
+}}}
+}}}
+
+
+[=#find]
+== Finding Data in Byte Strings ==
+
+The charstring class also provides methods for finding characters or other character strings within character strings.
+
+The findFirst() and findLast() methods return the first/last instance of a character or byte string within a byte string, or NULL if no match is found.
+
+{{{#!blockquote
+{{{#!code
+@../../examples/bytestring-find.cpp@
+}}}
+}}}
+
+{{{#!include contentend.html}}}
+
+{{{#!include footer.html}}}

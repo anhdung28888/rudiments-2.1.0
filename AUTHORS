@@ -1,0 +1,23 @@
+David Muse - david.muse@firstworks.com
+	core library code
+
+Florian Weps - fweps@greenmail.ch
+	libtool support, debian packaging support
+
+Matthais Saou - matthias.saou@est.une.marmotte.net
+	original spec file
+
+dolphpower
+	pkgconfig scripts
+
+Fixes/Patches incorporated from:
+	Taguchi Takeshi
+	Andreas Jochens
+	Gian Paolo Ciceri 
+	Edward Rudd
+	Ben Hutchings
+	Renat Sabitov
+	Claudio Friere
+	Georgiy Kirichenko
+	Simon Martin
+	George Carrette

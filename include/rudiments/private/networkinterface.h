@@ -1,0 +1,5 @@
+// Copyright (c) David Muse
+// See the COPYING file for more information.
+
+	private:
+		networkinterfaceprivate	*pvt;
